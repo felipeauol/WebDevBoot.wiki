@@ -45,3 +45,13 @@ for( let i = 0; i < lis.legth; i++){
     })        
 }
 ```
+
+## Other Types of Events
+
+There are numerous events that can be tracked using DOM. All of them are listed in [Mozilla's Event reference page](https://developer.mozilla.org/en-US/docs/Web/Events)
+
+Among the most used events we find:
+
+- **mouseover**: defined by a pointing device moving over the element that is being listened to or over one of its children
+
+- **mouseout**: defined by pointer moving out of the tracked element or out of one of its children
