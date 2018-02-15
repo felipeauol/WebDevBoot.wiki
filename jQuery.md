@@ -171,3 +171,12 @@ $("button").on("click", function(){
 })
 ```
 `slideUp()`, `slideDown()` and `slideToggle()` are analogous to fade effects and also have an optional callback function.
+
+
+----
+- Event binding on dynamically created elements
+
+```javascript
+$(staticAncestors).on(eventName, dynamicChild, function() {});
+```
+
